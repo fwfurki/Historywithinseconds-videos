@@ -62,5 +62,5 @@ Also avoid topics too close to these (for example, another video on the same per
 | Kentucky Meat Shower (Bath County 1876, vulture theory) | kentucky_meat_shower.mp4 | 2026-11-28 15:00 UTC | 445005483 |
 | Dagen H: Sweden switches to right-hand traffic (3 Sept 1967) | dagen_h.mp4 | 2026-11-28 18:00 UTC | 445018969 |
 | Mansa Musa crashes the gold price in Cairo (hajj, 1324) | mansa_musa_gold.mp4 | 2026-11-29 15:00 UTC | 445946227 |
-| Defenestration of Prague (23 May 1618) -> Thirty Years' War (reserved, in progress) | defenestration_prague.mp4 | 2026-11-29 18:00 UTC | pending |
+| Defenestration of Prague (23 May 1618) -> Thirty Years' War | defenestration_prague.mp4 | 2026-11-29 18:00 UTC | 445949431 |
 The two re-posts (Tunguska, Great Stink) are one-off extra slots; they do not fill the 15:00/18:00 UTC slots. Never re-post them again.
