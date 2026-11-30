@@ -64,5 +64,5 @@ Also avoid topics too close to these (for example, another video on the same per
 | Mansa Musa crashes the gold price in Cairo (hajj, 1324) | mansa_musa_gold.mp4 | 2026-11-29 15:00 UTC | 445946227 |
 | Defenestration of Prague (23 May 1618) -> Thirty Years' War | defenestration_prague.mp4 | 2026-11-29 18:00 UTC | 445949431 |
 | Anglo-Zanzibar War, the 38-minute war (27 Aug 1896) | zanzibar_38_minute_war.mp4 | 2026-11-30 15:00 UTC | 446982137 |
-| Theft of the Mona Lisa (Peruggia, Louvre 1911) | (reserved, in production) | 2026-11-30 18:00 UTC | - |
+| Theft of the Mona Lisa (Peruggia, Louvre 1911) | mona_lisa_theft.mp4 | 2026-11-30 18:00 UTC | 446986756 |
 The two re-posts (Tunguska, Great Stink) are one-off extra slots; they do not fill the 15:00/18:00 UTC slots. Never re-post them again.
