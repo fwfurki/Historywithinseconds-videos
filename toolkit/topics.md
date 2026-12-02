@@ -67,4 +67,6 @@ Also avoid topics too close to these (for example, another video on the same per
 | Theft of the Mona Lisa (Peruggia, Louvre 1911) | mona_lisa_theft.mp4 | 2026-11-30 18:00 UTC | 446986756 |
 | Tulip Mania (Holland 1637; Haarlem sale 3 Feb 1637; tulip breaking virus) | tulip_mania.mp4 | 2026-12-01 15:00 UTC | 448640263 |
 | The longitude problem (Scilly wreck 1707 -> John Harrison's H4) | longitude_harrison.mp4 | 2026-12-01 18:00 UTC | 448643367 |
+| Antikythera mechanism (sponge divers 1900, gears noticed 1902, ancient Greek astronomical calculator) | antikythera_mechanism.mp4 | 2026-12-02 15:00 UTC | 450276838 |
+| Emperor Norton (Joshua Norton, San Francisco 1859; rice crash, decrees, Bay Bridge) | emperor_norton.mp4 (reserved, in production) | 2026-12-02 18:00 UTC | pending |
 The two re-posts (Tunguska, Great Stink) are one-off extra slots; they do not fill the 15:00/18:00 UTC slots. Never re-post them again.
