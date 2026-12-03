@@ -70,5 +70,5 @@ Also avoid topics too close to these (for example, another video on the same per
 | Antikythera mechanism (sponge divers 1900, gears noticed 1902, ancient Greek astronomical calculator) | antikythera_mechanism.mp4 | 2026-12-02 15:00 UTC | 450276838 |
 | Emperor Norton (Joshua Norton, San Francisco 1859; rice crash, decrees, Bay Bridge) | emperor_norton.mp4 | 2026-12-02 18:00 UTC | 450281504 |
 | Toledo War (Ohio vs Michigan 1835; map error, Toledo Strip, Two Stickney, Upper Peninsula copper) | toledo_war.mp4 | 2026-12-03 18:00 UTC | 451820378 |
-| 1910 Halley's Comet panic (cyanogen, comet pills, Mark Twain) | (reserved, in production) | 2026-12-04 15:00 UTC (planned) | |
+| 1910 Halley's Comet panic (Yerkes cyanogen, Flammarion, comet pills/insurance, Mark Twain 1835/1910) | halley_comet_panic_1910.mp4 | 2026-12-04 15:00 UTC | 451827795 |
 The two re-posts (Tunguska, Great Stink) are one-off extra slots; they do not fill the 15:00/18:00 UTC slots. Never re-post them again.
