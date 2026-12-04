@@ -72,5 +72,5 @@ Also avoid topics too close to these (for example, another video on the same per
 | Toledo War (Ohio vs Michigan 1835; map error, Toledo Strip, Two Stickney, Upper Peninsula copper) | toledo_war.mp4 | 2026-12-03 18:00 UTC | 451820378 |
 | 1910 Halley's Comet panic (Yerkes cyanogen, Flammarion, comet pills/insurance, Mark Twain 1835/1910) | halley_comet_panic_1910.mp4 | 2026-12-04 15:00 UTC | 451827795 |
 | War of the Bucket (Modena vs Bologna, Zappolino 1325; Monteveglio, bucket trophy, Tassoni's La secchia rapita) | war_of_the_bucket.mp4 | 2026-12-04 18:00 UTC | 453403505 |
-| Great Hanoi Rat Hunt (1902; sewers, plague fear, 1-cent tail bounty, tailless rats, rat farms; "rat effect") | (reserved, in production) | 2026-12-05 15:00 UTC | - |
+| Great Hanoi Rat Hunt (1902; sewers, plague fear, 1-cent tail bounty, tailless rats, rat farms; "rat effect") | hanoi_rat_hunt.mp4 | 2026-12-05 15:00 UTC | 453412039 |
 The two re-posts (Tunguska, Great Stink) are one-off extra slots; they do not fill the 15:00/18:00 UTC slots. Never re-post them again.
