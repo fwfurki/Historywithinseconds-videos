@@ -128,6 +128,7 @@ function person(P,o){o=o||{};const sk=o.skin||SKINS[0],hc=o.hair||HAIRS[0],coat=
  if(o.head){R[3][0]+=o.head[0];R[3][1]+=o.head[1]||0;R[3][2]+=o.head[2]||0;}
  if(o.lean)R[1][0]+=o.lean;
  if(o.sit){for(const hb of[10,13]){R[hb]=[-1.45,0,0];R[hb+1]=[1.5,0,0];R[hb+2]=[-.05,0,0];}}
+ if(o.ride){for(const hb of[10,13]){const sd=hb==10?1:-1;R[hb]=[-1.0,0,sd*(o.ride>1?o.ride:.42)];R[hb+1]=[1.25,0,0];R[hb+2]=[-.25,0,0];}}
  const BN=poseBones(R);const id=nextId();const PP=Object.assign({},P,{id});
  const mats=new Float32Array([...sk,...(o.dress||coat),...(o.sleeve||shirt),...pants,...(o.shoes||[.13,.1,.08]),...hc,...(o.tie||o.belt||[.2,.14,.1]),...(o.dress||coat)]);
  const mp=[o.sleeve?-.585:(o.shortSleeve?.18:.585),o.dress?1:0,(o.dress||o.noVneck)?0:1,o.longcoat?1:((o.dress||o.apron||o.jacket===false)?0:.5)];
