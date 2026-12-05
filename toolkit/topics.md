@@ -74,5 +74,5 @@ Also avoid topics too close to these (for example, another video on the same per
 | War of the Bucket (Modena vs Bologna, Zappolino 1325; Monteveglio, bucket trophy, Tassoni's La secchia rapita) | war_of_the_bucket.mp4 | 2026-12-04 18:00 UTC | 453403505 |
 | Great Hanoi Rat Hunt (1902; sewers, plague fear, 1-cent tail bounty, tailless rats, rat farms; "rat effect") | hanoi_rat_hunt.mp4 | 2026-12-05 15:00 UTC | 453412039 |
 | Vasa warship (Stockholm, 10 Aug 1628; 64 cannons, stability test, gun ports, raised 1961, Swedish vs Amsterdam rulers) | vasa_warship.mp4 | 2026-12-05 18:00 UTC | 454890944 |
-| Colonel Blood steals the Crown Jewels (Tower of London, 9 May 1671) — RESERVED, in production | blood_crown_jewels.mp4 | 2026-12-06 18:00 UTC (planned) | |
+| Colonel Blood steals the Crown Jewels (Tower of London, 9 May 1671; parson disguise, flattened crown, orb, sceptre, pardon + £500/yr) | blood_crown_jewels.mp4 | 2026-12-06 18:00 UTC | 454897660 |
 The two re-posts (Tunguska, Great Stink) are one-off extra slots; they do not fill the 15:00/18:00 UTC slots. Never re-post them again.
