@@ -78,4 +78,5 @@ Also avoid topics too close to these (for example, another video on the same per
 | Gimli Glider (Air Canada Flight 143, 23 July 1983; pounds vs kilograms fuel error, glide to old RCAF Gimli base turned racetrack) | gimli_glider.mp4 | 2026-12-07 15:00 UTC | 455926572 |
 | Ghost Army (23rd HQ Special Troops 1944–45; inflatable tanks, sound trucks, spoof radio, fake patches, Rhine crossing 1945, secret until 1996) | ghost_army.mp4 | 2026-12-07 18:00 UTC | 455926697 |
 | Flannan Isles lighthouse keepers vanish (Eilean Mor, Dec 1900; Archtor saw light out 15 Dec, Hesperus/Joseph Moore 26 Dec, one oilskin left, west landing damage, giant wave verdict, diary entries a later myth) | flannan_isles.mp4 | 2026-12-08 15:00 UTC | 457002036 |
+| "Lord" Timothy Dexter (Newburyport, 1747–1806; Continental currency redeemed at par, warming pans to the Caribbean, coal to Newcastle legend, ~40 garden statues, A Pickle for the Knowing Ones 1802 + punctuation page) | timothy_dexter.mp4 | 2026-12-08 18:00 UTC | 457010499 |
 The two re-posts (Tunguska, Great Stink) are one-off extra slots; they do not fill the 15:00/18:00 UTC slots. Never re-post them again.
