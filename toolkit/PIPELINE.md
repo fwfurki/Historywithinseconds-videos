@@ -111,6 +111,9 @@ The owner wants everything to look smooth and high quality, like the smooth semi
 - **More v5 features:** people have separate detailed hands (fingers + thumb) and a suit-jacket length by default (`longcoat:1` for long coats, `jacket:false` for shirt + belt); `env({bloom:1})` adds glow around fire/lamps/explosions; `env({dof:[focusDist,range]})` blurs the background in close-ups; terrain with `pat:1` turns to dirt/rock automatically on steep slopes; global `TOON=.12` (soft shading).
 - **ENDING CARD MUST BE EASY TO UNDERSTAND (owner's rule):** the Archive fact is one simple, self-explanatory statement in plain words that a viewer who knows nothing can follow, with the who/why included. Max ~14 words per line, 2–3 lines, no unexplained place names or references. Example: "Boston rushed doctors and supplies to Halifax in 1917. To say thank you, Nova Scotia still sends Boston a giant Christmas tree every year." (BAD: "Every year, Nova Scotia still sends Boston a Christmas tree to say thank you.", because it doesn't say why.) Prefer to also say the fact in the narration or keep the card on screen ≥3.5 s.
 
+## Audio mix fix (Dec 11 2026)
+- `final.sh` used `[3:a]volume=0.55,[key2]sidechaincompress`, which fed the NARRATION in as the main input, so the "SFX" stem was really a second, compressed copy of the voice and the real SFX were dropped. It now labels the SFX explicitly (`[3:a]volume=0.45[fxv];[fxv][key2]sidechaincompress`) with the bed at 0.27. Re-measure speech vs music-only parts after every mix.
+
 ## Rendering environment notes
 - Chrome is at /usr/bin/google-chrome; playwright is at /opt/npm-tools/node_modules/playwright (or set the PW env var).
 - If the playwright path or fonts differ in the new workspace, adapt `cap.js`. The fonts used are Montserrat (labels and subtitles) and DejaVu Serif (quotes).
